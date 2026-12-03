@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+data/oracle.log
+data/*.bak
+data/*.tmp
